@@ -1,0 +1,7 @@
+Total Spend   = CALCULATE(SUM(transactions[amount_inr]), transactions[direction] = "Debit")
+Total Inflow  = CALCULATE(SUM(transactions[amount_inr]), transactions[direction] = "Credit")
+Net Flow      = [Total Inflow] - [Total Spend]
+Flagged Txns  = SUM(transactions[is_flagged])
+Flagged Rate  = DIVIDE([Flagged Txns], COUNTROWS(transactions))   -- formatted as %
+Avg Txn Value = DIVIDE(SUM(transactions[amount_inr]), COUNTROWS(transactions))
+Customers     = DISTINCTCOUNT(customers[customer_id])
