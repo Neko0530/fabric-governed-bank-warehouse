@@ -1,0 +1,17 @@
+employee_id,employee_name,email,branch_id,role
+1,Manager 1,manager1@examplebank.com,1,Branch Manager
+2,Manager 2,manager2@examplebank.com,2,Branch Manager
+3,Manager 3,manager3@examplebank.com,3,Branch Manager
+4,Manager 4,manager4@examplebank.com,4,Branch Manager
+5,Manager 5,manager5@examplebank.com,5,Branch Manager
+6,Manager 6,manager6@examplebank.com,6,Branch Manager
+7,Manager 7,manager7@examplebank.com,7,Branch Manager
+8,Manager 8,manager8@examplebank.com,8,Branch Manager
+9,Manager 9,manager9@examplebank.com,9,Branch Manager
+10,Manager 10,manager10@examplebank.com,10,Branch Manager
+11,Manager 11,manager11@examplebank.com,11,Branch Manager
+12,Manager 12,manager12@examplebank.com,12,Branch Manager
+13,Manager 13,manager13@examplebank.com,13,Branch Manager
+14,Manager 14,manager14@examplebank.com,14,Branch Manager
+15,Manager 15,manager15@examplebank.com,15,Branch Manager
+16,Manager 16,manager16@examplebank.com,16,Branch Manager

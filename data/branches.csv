@@ -1,0 +1,17 @@
+branch_id,branch_name,city,region
+1,Mumbai Central,Mumbai,West
+2,Delhi Central,Delhi,North
+3,Bengaluru Central,Bengaluru,South
+4,Chennai Central,Chennai,South
+5,Pune Central,Pune,West
+6,Hyderabad Central,Hyderabad,South
+7,Kolkata Central,Kolkata,East
+8,Ahmedabad Central,Ahmedabad,West
+9,Mumbai East,Mumbai,West
+10,Delhi East,Delhi,North
+11,Bengaluru East,Bengaluru,South
+12,Chennai East,Chennai,South
+13,Pune East,Pune,West
+14,Hyderabad East,Hyderabad,South
+15,Kolkata East,Kolkata,East
+16,Ahmedabad East,Ahmedabad,West
